@@ -1,0 +1,5 @@
+question,answer
+"How do I reset my password?","Go to the account portal, click 'Forgot Password', and follow the email instructions."
+"VPN not working","Check internet connection, then relaunch the VPN client and retry. If it persists, create a ticket."
+"Can't access email","Verify your login on the web portal. If login works but client doesn't, try removing and re-adding the account."
+"Slow Wi-Fi","Move closer to the router, disconnect unused devices, and run a speed test."
